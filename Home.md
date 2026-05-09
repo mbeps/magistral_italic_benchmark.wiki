@@ -4,8 +4,6 @@ This project benchmarks **Magistral Small**, Mistral AI's first open reasoning m
 
 The benchmark is one component of a broader MSc AI study at King's College London that evaluates three large language models — LLaMA 3.1, Mistral Nemo, and Magistral Small — on Italian-language tasks, with and without fine-tuning. Magistral's native reasoning capability makes it the most distinctive model in the study and the primary vehicle for investigating the reasoning-uplift hypothesis.
 
-For full technical detail, see the [detailed benchmark wiki](../magistral-benchmark.md).
-
 ---
 
 # The Model
